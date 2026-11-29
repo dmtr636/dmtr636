@@ -19,7 +19,7 @@
 
 ## 📫 Connect with Me
 
-🚀 Portfolio: https://dmtr636.ru - Explore my projects and work in detail!  
+🚀 Portfolio: [dmtr636.ru](https://dmtr636.ru) - Explore my projects and work in detail!  
 📧 Email: dmtr636@gmail.com  
 ✈️ Telegram: [@dmtr636](https://t.me/dmtr636)
 
