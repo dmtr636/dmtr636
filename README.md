@@ -3,7 +3,7 @@
 ### Fullstack Developer
 
 - 💡 Building high-performance web & mobile apps with **4+ years** of experience using **React, TypeScript, Spring, React Native**
-- 🏆 **2x Winner** of "Leaders of Digital Transformation" Hackathon (2023, 2024), **prize winner** in 2025
+- 🏆 **2x Winner** of ["Leaders of Digital Transformation"](https://i.moscow/lct) Hackathon (2023, 2024), **prize winner** in 2025
 - 🚀 Co-founder of [expfolio.com](https://expfolio.com/)
 
 ## 🛠 Tech Stack
